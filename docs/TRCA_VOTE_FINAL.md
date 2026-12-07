@@ -52,6 +52,8 @@ python -m venv .venv
 
 ## 代码与复现
 
+频率复测、带标签采集、FBCCA 门槛标定与 TRCA 拟合的步骤见[实验复现指南](SSVEP_EXPERIMENT_WORKFLOW.md)。
+
 | 路径 | 内容 |
 | --- | --- |
 | [实车入口](../car/run_trca_vote_car.py) | 要求指定小车串口，启动投票模式。 |

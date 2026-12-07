@@ -16,7 +16,8 @@ CONFIG=ROOT/'results/three_way_d2e616a_20261129/configuration.json'
 
 def load_thresholds(path=CONFIG):
     config=json.loads(Path(path).read_text(encoding='utf-8'))
-    if config.get('baseline_commit')!='d2e616a':raise ValueError('unexpected calibration baseline')
+    if config.get('baseline_commit') != 'd2e616a' and config.get('kind') != 'adaptive-fbcca-thresholds':
+        raise ValueError('unexpected FBCCA calibration format')
     thresholds={}
     for key,value in config['adaptive_fit'].items():
         mask=ast.literal_eval(key)

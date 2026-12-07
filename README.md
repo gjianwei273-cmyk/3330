@@ -4,6 +4,8 @@
 
 [设备、通道接线与控制流程](docs/TRCA_VOTE_FINAL.md)
 
+[频率复测、数据采集和 FBCCA/TRCA 标定](docs/SSVEP_EXPERIMENT_WORKFLOW.md)
+
 ## 启动
 
 在仓库根目录打开 PowerShell，使用 Python 3.11。
