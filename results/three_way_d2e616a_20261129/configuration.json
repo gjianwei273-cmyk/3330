@@ -1,0 +1,138 @@
+{
+  "baseline_commit": "d2e616a",
+  "frozen_sources": {
+    "car/practical_fbcca.py": {
+      "working_sha256": "7a4113229c5346fd298ec90af471646a2176daca91fb92a600cc20a8526062d4",
+      "reference_normalized_sha256": "d38d21aae0cec9323923b6461c9b851049f58b82e1fdfc19c8d7a6c1ce27311a"
+    },
+    "car/quality_gate.py": {
+      "working_sha256": "dbdcb83306a792bebbf1d656ce6e4e00877664c0da20f43d190d01f90457bcd7",
+      "reference_normalized_sha256": "815eac67073dac9014fc2a0f6a5b4adfe45a86fb4e62781f1c4f068e238852ff"
+    },
+    "car/guarded_fbcca.py": {
+      "working_sha256": "34c094123ba0e0ba1d16082545ab0df963c07655bac5af90c551c9728c00f48f",
+      "reference_normalized_sha256": "59457914af2a0ace9c9bea7133e25f4e65557a1315e0befbf1add13d51529d4d"
+    },
+    "car/intent_gate.py": {
+      "working_sha256": "4cdeff2a0c3287ffae3d05472fefd1545597054cab21b2ae5b8fc0a9981f3324",
+      "reference_normalized_sha256": "4cdeff2a0c3287ffae3d05472fefd1545597054cab21b2ae5b8fc0a9981f3324"
+    },
+    "car/mains_filter.py": {
+      "working_sha256": "c98fcd1ad2b7b0e6a7d2586a6a4e912c0acd93cafe574d91241c695b03a210f2",
+      "reference_normalized_sha256": "c98fcd1ad2b7b0e6a7d2586a6a4e912c0acd93cafe574d91241c695b03a210f2"
+    },
+    "car/stimulus_display.py": {
+      "working_sha256": "c7497f0ad91db131a292ea56281586563014b7e9be09dabb864210cdbfc62058",
+      "reference_normalized_sha256": "c7497f0ad91db131a292ea56281586563014b7e9be09dabb864210cdbfc62058"
+    },
+    "car/benchmark_display.py": {
+      "working_sha256": "df04cd07cc52f1799e18ffcd52c0b4e84aaf0ee26033bb043ee47ab4b36dae19",
+      "reference_normalized_sha256": "df04cd07cc52f1799e18ffcd52c0b4e84aaf0ee26033bb043ee47ab4b36dae19"
+    },
+    "car/runtime_diagnostics.py": {
+      "working_sha256": "55273f726e654be85880f77fa88defaf5d19675ab31a5e7979802a4c4e78362a",
+      "reference_normalized_sha256": "55273f726e654be85880f77fa88defaf5d19675ab31a5e7979802a4c4e78362a"
+    },
+    "car/run_optimized_fbcca.py": {
+      "working_sha256": "14e08498ed69d3ae854aa2b74738ec79b6005fdb7fdfd26072f595f5b5651fbf",
+      "reference_normalized_sha256": "8a59c3dd8ba13e5425bf42bb9e1bb094e4bdcd7e09f17b7a72b37cd8deee5e9e"
+    },
+    "src/ssvep_cca.py": {
+      "working_sha256": "a0fa3af574704b543c7344da622bc2a66ec98eec144fe3524f05c72433b2b628",
+      "reference_normalized_sha256": "2ab6433affac26d250b6977df110a766d2f80ebd8d9ef6a5fca8f2ca493d6e7a"
+    },
+    "car/calibration/intent_occipital_20261129.json": {
+      "working_sha256": "de327b17d1e64de91d2ab67cecc0efb319c4995aaa4a8aa5bed7dd778e500012",
+      "reference_normalized_sha256": "7835cab1a8d502b9fab220322236c0ade2291f5316b424431f77136a80932f10"
+    }
+  },
+  "short_profile": {
+    "schema": 1,
+    "kind": "target-background-contrast",
+    "sampling_rate_hz": 200,
+    "window_samples": 200,
+    "eeg_channels": [
+      0,
+      1,
+      2
+    ],
+    "mains_frequency": 50.0,
+    "mains_q": 20.0,
+    "threshold": 0.0
+  },
+  "analysis_sha256": "20605431509504a912d5f50a68c9f8aad51cec9298e189f2ee89b45a7c2c7430",
+  "short_fit": {
+    "(0, 1, 2)": {
+      "threshold": 0.0,
+      "target_retention": 0.9385521885521897,
+      "center_acceptance": 0.4411764705882353,
+      "target_windows": 140,
+      "requested_retention": 0.95,
+      "note": "95% infeasible; zero threshold maximizes retention within allowed nonnegative range"
+    }
+  },
+  "adaptive_fit": {
+    "(1,)": {
+      "threshold": 0.09781994149218552,
+      "target_retention": 0.9910714285714284,
+      "center_acceptance": 0.0,
+      "target_trials": 14,
+      "target_windows": 121,
+      "center_windows": 53
+    },
+    "(0,)": {
+      "threshold": 0.08668864368185683,
+      "target_retention": 0.9652777777777775,
+      "center_acceptance": 0.0,
+      "target_trials": 14,
+      "target_windows": 115,
+      "center_windows": 37
+    },
+    "(0, 1)": {
+      "threshold": 0.10168930154949272,
+      "target_retention": 0.9593253968253965,
+      "center_acceptance": 0.0,
+      "target_trials": 14,
+      "target_windows": 115,
+      "center_windows": 35
+    },
+    "(2,)": {
+      "threshold": 0.07011622954659512,
+      "target_retention": 0.9999999999999998,
+      "center_acceptance": 0.0,
+      "target_trials": 14,
+      "target_windows": 115,
+      "center_windows": 43
+    },
+    "(0, 2)": {
+      "threshold": 0.0728988024294532,
+      "target_retention": 0.966269841269841,
+      "center_acceptance": 0.08571428571428572,
+      "target_trials": 14,
+      "target_windows": 115,
+      "center_windows": 35
+    },
+    "(1, 2)": {
+      "threshold": 0.0652927331059824,
+      "target_retention": 0.9593253968253965,
+      "center_acceptance": 0.023809523809523808,
+      "target_trials": 14,
+      "target_windows": 115,
+      "center_windows": 42
+    },
+    "(0, 1, 2)": {
+      "threshold": 0.06641537662381615,
+      "target_retention": 0.9513888888888886,
+      "center_acceptance": 0.14705882352941177,
+      "target_trials": 14,
+      "target_windows": 115,
+      "center_windows": 34
+    }
+  },
+  "source_sha256": {
+    "samples.csv": "e86336162e1f804ecf8c182d6924578145b197b25bc1235cb44e40fe3539075a",
+    "metadata.json": "e57d24066edf24c68ef32670df5ec3e201d47f412777d6cf0886ea7036a34a2e",
+    "events.json": "198694461fdf5f8617516ded0f8391585191a19f715953ce4171a702097208a6"
+  },
+  "note": "Exploratory same-session comparison; no live promotion. Adaptive masks need separate calibration; FPz excluded in all arms."
+}

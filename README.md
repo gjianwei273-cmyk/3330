@@ -6,8 +6,6 @@
 
 ## 启动
 
-先按[运行文件](docs/TRCA_VOTE_FINAL.md#运行文件)一节，将项目本地已有的模型和标定文件复制到对应路径。
-
 在仓库根目录打开 PowerShell，使用 Python 3.11。
 
 ```powershell
@@ -24,4 +22,4 @@ python -m venv .venv
 .\.venv\Scripts\python.exe -m unittest car.tests.test_trca_vote_live -v
 ```
 
-仓库包含 Windows 电脑端代码、项目说明和模拟串口测试。模型与标定文件由项目本地提供。
+仓库包含 Windows 电脑端代码、已导出的 TRCA 模型、FBCCA 标定配置和模拟串口测试。

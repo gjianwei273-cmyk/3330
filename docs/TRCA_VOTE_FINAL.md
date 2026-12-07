@@ -34,13 +34,6 @@ O1、Oz、O2 覆盖左右与中线枕区，用来采集对视觉闪烁的稳态�
 3. 两个模型各自检查分数与领先差。单方有合格票时可采用该票。双方同向时采用较低的证据分。双方冲突或都弃权时输出 `STOP`。启动一个方向需连续两次确认，切换方向先停车。
 4. 暂停、退出或有效判定超时（约 0.5 秒）时，程序通过串口发送停车指令。`Space` 暂停或恢复，`Esc` 停车并退出。
 
-## 运行文件
-
-从项目原目录复制以下两个文件到此仓库的同名相对路径，保留原有目录结构。用现有模型和标定即可运行。
-
-- `car/calibration/trca_vote_20261129.json`
-- `results/three_way_d2e616a_20261129/configuration.json`
-
 ## 从仓库根目录运行
 
 ```powershell
@@ -64,6 +57,7 @@ python -m venv .venv
 | [实车入口](../car/run_trca_vote_car.py) | 要求指定小车串口，启动投票模式。 |
 | [投票解码器](../car/run_trca_vote_preview.py) 与 [模型实现](../car/trca_vote_model.py) | 时间对齐、FBCCA 与 TRCA 证据、投票与方向确认。 |
 | [实时控制](../car/practical_fbcca.py) | 采集、显示、串口输出及判定超时保护。 |
+| [TRCA 模型](../car/calibration/trca_vote_20261129.json) 与 [FBCCA 标定](../results/three_way_d2e616a_20261129/configuration.json) | 启动时直接加载，使用现有参数即可运行。 |
 | [实时入口测试](../car/tests/test_trca_vote_live.py) | 检查启动命令、解码行为与模拟串口。 |
 
 运行后在 `results/runtime/` 查看 `trca_vote_car_*.events.jsonl`，其中记录活动通道、两套分数、判定原因与输出指令。相邻 `.json` 文件保存运行和软件显示时序摘要。
