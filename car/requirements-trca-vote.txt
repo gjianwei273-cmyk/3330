@@ -1,0 +1,5 @@
+brainflow==5.23.0
+numpy==2.4.6
+scipy==1.17.1
+pygame==2.6.1
+pyserial==3.5
